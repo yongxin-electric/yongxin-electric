@@ -1,3 +1,7 @@
+## v7.21.36 (2026-12-01)
+- Repair shared CSS and responsive metadata across all product pages; fix NHD wordmark contrast.
+- Full all-product template and search metadata audit.
+
 ## v7.21.35 — 2026-11-30
 - Trace 11 existing Schneider contactor model pages to TeSys Catalog 2026 (manufacturer model index, no inferred ratings).
 - Add ten RIKO photographed product records and linked brand/category pages.

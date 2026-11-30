@@ -615,3 +615,6 @@ img{display:block;max-width:100%}
 
 /* Accessible mobile-friendly technical specifications on new RIKO pages */
 .product-spec-table{overflow-x:auto;max-width:100%;margin:22px 0 34px}.product-spec-table table{border-collapse:collapse;width:100%;font-size:15px}.product-spec-table th,.product-spec-table td{border-bottom:1px solid #dce5de;padding:12px 16px;text-align:left;vertical-align:top}.product-spec-table th{background:#f1f6f3;width:33%;color:#294c36}@media(max-width:600px){.product-spec-table th,.product-spec-table td{padding:10px;font-size:13px}}
+
+/* v7.21.36: keep NHD transparent blue emblem and dark recolored wordmark legible on light cards */
+.brand-logo-box img[src="assets/brand-logos/nhd.png"]{object-fit:contain;max-width:100%;}
