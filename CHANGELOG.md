@@ -1,3 +1,10 @@
+## v7.21.35 — 2026-11-30
+- Trace 11 existing Schneider contactor model pages to TeSys Catalog 2026 (manufacturer model index, no inferred ratings).
+- Add ten RIKO photographed product records and linked brand/category pages.
+- Add NHD Taiwan brand logo; add unobtrusive site-wide footer version marker.
+- Synchronize static discoverability, sitemap, product search and product count.
+- Reject cross-model reference photos; preserve SEO, inquiry flow and Search Console verification.
+
 ## v7.21.34 (2026-11-26)
 - 新增三菱電機 Mitsubishi Electric SD-Q11 DC24V 電磁接觸器商品頁，實物正面標示 Aux. 1a（1NO），不得誤寫成 1A 額定電流。
 - 使用本次上傳的五張商品照片，依實際角度排序並加入低干擾「永信電料行」識別，提供可點選相簿。
