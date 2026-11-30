@@ -70,5 +70,5 @@ GitHub Pages：`https://yongxin-electric.github.io/yongxin-electric/`
 
 
 
-## v7.21.36（2026-11-30）
+## v7.21.37（2026-11-30）
 本版新增 RIKO 10 款商品實拍頁、品牌與分類入口，NHD 賀電台灣 Logo 牆、全站頁尾版本號、商品靜態連結與 Sitemap／搜尋索引同步。詳細參見 UPDATE_NOTES_v7_21_35.md。

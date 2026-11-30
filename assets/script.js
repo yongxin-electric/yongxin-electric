@@ -54,7 +54,7 @@ function ensureThumbLabels() {
         const photoMatch = raw.match(/照片\s*\d+/);
         if (photoMatch) label = photoMatch[0];
       }
-      if (!label) label = index === 0 ? "主圖" : `照片 ${index + 1}`;
+      if (!label) label = index === 0 ? "商品主圖" : `補充視角 ${index + 1}`;
       if (!span) {
         span = document.createElement('span');
         button.appendChild(span);
@@ -100,4 +100,4 @@ document.querySelectorAll('.knowledge-categories button').forEach((button) => {
 });
 
 // Release version marker - inserted into shared footer on every page.
-(function(){function stamp(){document.querySelectorAll('.pro-footer .footer-copy').forEach(function(el){if(!el.querySelector('.yx-site-version')){var x=document.createElement('small');x.className='yx-site-version';x.textContent='v7.21.36';x.setAttribute('aria-label','網站版本 v7.21.36');el.appendChild(x);}});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',stamp);else stamp();})();
+(function(){function stamp(){document.querySelectorAll('.pro-footer .footer-copy').forEach(function(el){if(!el.querySelector('.yx-site-version')){var x=document.createElement('small');x.className='yx-site-version';x.textContent='v7.21.37';x.setAttribute('aria-label','網站版本 v7.21.37');el.appendChild(x);}});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',stamp);else stamp();})();
