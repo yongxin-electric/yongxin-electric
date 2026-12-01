@@ -514,3 +514,8 @@
 - 同步版本號 v7.21.37，不更改產品的實際技術規格、圖檔、詢價連結、Canonical 與 Google 驗證檔。
 
 
+
+## v7.21.38 — Clean public product specifications and customer-facing copy (2026-12-01)
+- Audit 291 product pages and remove internal folder/upload qualifiers.
+- Standardize Schneider public-facing specification cards and manufacturer notes.
+- Preserve catalog evidence, gallery assets, product URLs, inquiry links and SEO infrastructure.

@@ -100,4 +100,4 @@ document.querySelectorAll('.knowledge-categories button').forEach((button) => {
 });
 
 // Release version marker - inserted into shared footer on every page.
-(function(){function stamp(){document.querySelectorAll('.pro-footer .footer-copy').forEach(function(el){if(!el.querySelector('.yx-site-version')){var x=document.createElement('small');x.className='yx-site-version';x.textContent='v7.21.37';x.setAttribute('aria-label','網站版本 v7.21.37');el.appendChild(x);}});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',stamp);else stamp();})();
+(function(){function stamp(){document.querySelectorAll('.pro-footer .footer-copy').forEach(function(el){if(!el.querySelector('.yx-site-version')){var x=document.createElement('small');x.className='yx-site-version';x.textContent='v7.21.38';x.setAttribute('aria-label','網站版本 v7.21.38');el.appendChild(x);}});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',stamp);else stamp();})();
