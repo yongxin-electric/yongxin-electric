@@ -537,3 +537,6 @@ Photo review: supplied screenshot images may be reference renderings; attributio
 - Audit 291 product pages and remove internal folder/upload qualifiers.
 - Standardize Schneider public-facing specification cards and manufacturer notes.
 - Preserve catalog evidence, gallery assets, product URLs, inquiry links and SEO infrastructure.
+
+## v7.21.41
+Add TECO inverter and FOTEK timer catalog entries.
