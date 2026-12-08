@@ -1,3 +1,6 @@
+# v7.21.40
+Homepage SEO and brand metadata; added verified E510-202-SH3 product with six watermarked photos; synchronized TECO category, search, sitemap and footer.
+
 # v7.21.39 — LC1D12M7 photo gallery update (2026-12-01)
 
 Baseline: v7.21.38 Full ZIP.

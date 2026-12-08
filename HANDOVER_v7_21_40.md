@@ -1,0 +1,3 @@
+# 下一個對話繼承詞語
+永信電料行網站最新製作基準 v7.21.40 Full ZIP，前版 v7.21.39。新增經銘牌確認之 TECO E510-202-SH3（200–240V 三相、2HP／1.5kW）商品頁與六張永信浮水印實物照片；保留既有 JNL510-203-SH3-NP 五張照片，其他八個資料夾因型號、重複或來源未確認暫緩。首頁 Title、H1、Description、OG、WebSite／Organization JSON-LD 與48px既有品牌 favicon 引用更新。共292商品頁、378 Sitemap URLs，搜尋索引292筆，TECO品牌4商品、變頻器2商品。Google驗證檔不變，Footer v7.21.40。靜態連結無缺漏，SEO必要標籤無缺漏；89個既有商品頁非四格規格卡，瀏覽器被環境阻擋未驗收。原先11個已確認型錄品牌不變（Mitsubishi Electric、FOTEK、Shihlin、NKK、ANLY、Siemens、KSS、Fuji Electric、RIKO、Schneider Electric、NHD），本次只查TECO原廠產品頁，不新增已交付型錄計數。下次先確認GitHub實際版本及最新Full ZIP；保留原有資料、照片與功能，交付Update ZIP、Full ZIP、英文Commit Summary、SITE_SYNC_AUDIT、SEO_AUDIT、下一個對話繼承詞語。Google站名及搜尋favicon受子目錄限制，需另行處理根網域，不宣稱已更新Google結果。
+Commit: v7.21.40 Improve homepage SEO and add verified TECO E510 inverter gallery
