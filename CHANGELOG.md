@@ -1,3 +1,6 @@
+# v7.21.42
+Correct TECO JNA510-2010-SE3 cover and gallery labels.
+
 # v7.21.40
 Homepage SEO and brand metadata; added verified E510-202-SH3 product with six watermarked photos; synchronized TECO category, search, sitemap and footer.
 
